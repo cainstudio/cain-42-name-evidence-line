@@ -1,0 +1,20 @@
+[
+ {
+  "bundle": "name-evidence-2-2026-12-04",
+  "seal": "OMEGA-000001920",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-04T15:10:01Z",
+  "sealed_merkle_root": "0efdf6170d0bdc694d6878a23c4d289ca9b1e0a76cf8e647bdab4f441b8f6c28",
+  "root_matches": true,
+  "study_verdict": null
+ },
+ {
+  "bundle": "name-docket-2026-12-04",
+  "seal": "OMEGA-000001922",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-04T15:11:53Z",
+  "sealed_merkle_root": "381b4ecc0a877e1c3d51e72eff49950c93521ba92df3fe421967242d3a27e9bc",
+  "root_matches": true,
+  "study_verdict": "FRONTIER_DOCKET_VERIFIED"
+ }
+]

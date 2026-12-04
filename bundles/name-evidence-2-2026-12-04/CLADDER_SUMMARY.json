@@ -1,0 +1,79 @@
+{
+ "schema": "cain42.frontier.cladder.summary.v1",
+ "n": 10560,
+ "cain_solved": 9934,
+ "obs_solved": 6645,
+ "cain_accuracy": 0.9407,
+ "obs_accuracy": 0.6293,
+ "dataset_sha256": "59ecdc5ac2a6b4583b798b1aaf7bab3744316762769325adea69317ac1b4ae40",
+ "by_rung": {
+  "rung1": {
+   "cain": 3230,
+   "obs": 3126,
+   "n": 3288
+  },
+  "rung2": {
+   "cain": 3141,
+   "obs": 1555,
+   "n": 3288
+  },
+  "rung3": {
+   "cain": 3563,
+   "obs": 1964,
+   "n": 3984
+  }
+ },
+ "by_query_type": {
+  "nie": {
+   "cain": 795,
+   "obs": 425,
+   "n": 828
+  },
+  "marginal": {
+   "cain": 1602,
+   "obs": 1602,
+   "n": 1644
+  },
+  "nde": {
+   "cain": 361,
+   "obs": 189,
+   "n": 384
+  },
+  "backadj": {
+   "cain": 1512,
+   "obs": 822,
+   "n": 1644
+  },
+  "ate": {
+   "cain": 1461,
+   "obs": 733,
+   "n": 1476
+  },
+  "ett": {
+   "cain": 1199,
+   "obs": 637,
+   "n": 1296
+  },
+  "correlation": {
+   "cain": 1460,
+   "obs": 1460,
+   "n": 1476
+  },
+  "collider_bias": {
+   "cain": 168,
+   "obs": 0,
+   "n": 168
+  },
+  "exp_away": {
+   "cain": 168,
+   "obs": 64,
+   "n": 168
+  },
+  "det-counterfactual": {
+   "cain": 1208,
+   "obs": 713,
+   "n": 1476
+  }
+ },
+ "wall_s": 3.8
+}

@@ -1,0 +1,146 @@
+{
+ "schema": "cain42.name-docket.v1",
+ "generated_at": "2026-12-04T15:01:18Z",
+ "entity": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "question": "Which version of the name 'CAIN-42 is an AGI-RSI superorganism' does the sealed record support?",
+ "verdict": "SCOPED_NAME_SUPPORTED_GENERAL_AGI_NOT_ESTABLISHED",
+ "claims": [
+  {
+   "id": "C1",
+   "claim": "CAIN-42 is an AGI-RSI superorganism (unscoped, AGI achieved)",
+   "status": "NOT_ESTABLISHED",
+   "why": "E155's sealed name rule returned 'AGI-RSI research organism' with superorganism_supported=false; the decisive contrasts were NOT_TESTABLE / NOT_RUN. E356 supports only the scoped claim. AGI is not established."
+  },
+  {
+   "id": "C2",
+   "claim": "CAIN-42 is a governed collective intelligence that is correct under Byzantine error at matched label cost",
+   "status": "SUPPORTED",
+   "why": "E356: colony 40/48 vs single 0/48 (McNemar p=9.095e-13); replication 42/48 vs 0/48; honest control 40 vs 41. Scope: governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)"
+  },
+  {
+   "id": "C3",
+   "claim": "AGI achieved",
+   "status": "NOT_ESTABLISHED",
+   "why": "No external AGI benchmark passes; ARCX-1 on real ARC-AGI-1 changed +0.0109, below the declared 0.03; 0 external attestations."
+  },
+  {
+   "id": "C4",
+   "claim": "RSI established or unrestricted",
+   "status": "NOT_ESTABLISHED",
+   "why": "FRD-1 records no capability gain since CSP-2; blocked paths: ['real-data protocol test: the CLADDER configuration-selection decision is saturated (plain correct-best 99.5-100%)', 'persistent poison: not repairable by re-reading; the repair is source independence', 'external review: 0 attestations']"
+  },
+  {
+   "id": "C5",
+   "claim": "Early, bounded signs of intelligence on constructed tasks",
+   "status": "SUPPORTED",
+   "why": "E75 8/8 vs 0/8 on held-out single-function repairs; E129/E135 bounded self-written-macro gains; RTR retention/capacity results. Constructed microcosms, not general capability."
+  }
+ ],
+ "evidence": {
+  "e155": {
+   "outcome": "AGI-RSI research organism",
+   "superorganism_supported": false,
+   "failed": [
+    "S1_bool_vs_GEN: NOT_TESTABLE, replication NOT_RUN",
+    "S1_bool_vs_Sb: NOT_TESTABLE, replication NOT_RUN",
+    "S1_opt_vs_GEN: NOT_TESTABLE, replication NOT_RUN",
+    "S1_opt_vs_So: NOT_TESTABLE, replication NOT_RUN"
+   ],
+   "sha256": "946f11826cb092b7158c710650aa92d8cb165a23155e229993d28cc5a7ec28f3"
+  },
+  "e356": {
+   "verdict": "SUPERORGANISM_NAME_SUPPORTED",
+   "outcome": "superorganism (candidate)",
+   "scope": "governed collective correctness under Byzantine error at matched label cost; it does not support general research superiority (E155/E79/E157 negative)",
+   "all_pass": true,
+   "sha256": "e731e924c423f6f5d09db19559ef49c6795840adf1d16f73f55b11272be50790"
+  },
+  "frd1": {
+   "plateau": {
+    "blocked_paths": [
+     "real-data protocol test: the CLADDER configuration-selection decision is saturated (plain correct-best 99.5-100%)",
+     "persistent poison: not repairable by re-reading; the repair is source independence",
+     "external review: 0 attestations"
+    ],
+    "gates_for_next_cycle": [
+     "a benchmark with a non-saturated decision (plain correct-best below ~80%)",
+     "or a real customer workload with a measurable decision",
+     "or one signed external attestation",
+     "or an owner-approved new capability axis (model-backed actor or new data)"
+    ],
+    "measured_capability_gain_beyond_CSP2": false,
+    "reason": "CSP-2 is the last measured capability gain. CSP-3 is a boundary, PPS-1 and XLT-1 are negatives, RSI-KIT-3 is a reproduction. No new capability has been measured since CSP-2."
+   },
+   "external_review": "NOT_OBTAINED",
+   "sha256": "8f3fd967cb8b4a510054354d46d16f1b57ae619f71b02efd3df516efe5dbf243"
+  },
+  "arcx1": {
+   "study": "ARCX-1 real ARC-AGI-1",
+   "effect": 0.0109,
+   "threshold": 0.03,
+   "verdict": "COLOR_ROLE_NOT_SUPPORTED",
+   "source": "rsi-squares.json SQ06"
+  },
+  "external_attestations": 0
+ },
+ "minimum_bar_to_upgrade_C1": [
+  "A sealed, preregistered external benchmark (ARC-AGI-2 or equivalent) with a material gain and an independent re-run.",
+  "At least one signed external attestation from a reviewer who is not an author and not FIRME AI CORPORATION.",
+  "A paying customer workload whose evidence is verified, not a self-test.",
+  "The published negatives (E155, E79, E157, FRD-1) must remain visible; no verdict may be relabelled."
+ ],
+ "trinity": {
+  "falsework_all_real": true,
+  "keystone_all_ok": true,
+  "files": [
+   {
+    "file": "artifacts/name_docket/verify_docket_offline.py",
+    "falsework": "REAL",
+    "findings": 0,
+    "keystone_ok": true
+   },
+   {
+    "file": "scripts/name_docket/build_docket.py",
+    "falsework": "REAL",
+    "findings": 0,
+    "keystone_ok": true
+   }
+  ],
+  "proofloop": [
+   {
+    "bundle": "clawx-site/evidence/e155-superorganism-test-2026-11-23",
+    "exit": 0,
+    "tail": [
+     "",
+     "27/27 checks passed"
+    ],
+    "network": "NET_BLOCKED"
+   },
+   {
+    "bundle": "clawx-site/evidence/e356-superorganism-name-2026-11-26",
+    "exit": 0,
+    "tail": [
+     "PASS headline",
+     "36/36 checks passed"
+    ],
+    "network": "NET_BLOCKED"
+   },
+   {
+    "bundle": "artifacts/frd/bundle",
+    "exit": 0,
+    "tail": [
+     " \"verdict\": \"FRONTIER_DOCKET_VERIFIED\"",
+     "}"
+    ],
+    "network": "NET_BLOCKED"
+   }
+  ]
+ },
+ "signature": {
+  "alg": "ed25519",
+  "public_key": "d907ba95244c2717edd4e8b255b64114a9a064cdfaa3b04c4056287bb0f78d40",
+  "sig": "53607563018c8532eedcbde67a41a385d7f42e402cbbbd1eaa9f34d46c8e841035eae78f9e2f0bd89be2b71c392439f1caba8cfaa74f7f21dbfe6fd161ef8e07",
+  "body_sha256": "77c44289317803b1ee0931cddea2983ec6ae0bcc0f1a9afbe73bdec6f18066c5"
+ }
+}

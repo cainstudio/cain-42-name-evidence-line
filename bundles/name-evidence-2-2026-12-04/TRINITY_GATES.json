@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.name.trinity.v1",
+ "falsework": {
+  "grade": "REAL",
+  "total_findings": 0,
+  "by_severity": {
+   "CRITICAL": 0,
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "files": 3
+ },
+ "keystone": {
+  "repo_scan": {
+   "exit": 0,
+   "tail": [
+    "{\"at\": \"2026-12-04T15:07:38Z\", \"by_severity\": {}, \"files_scanned\": 3, \"findings\": [], \"root\": \"/root/cain-studio-platform/cain/name_evidence\"}"
+   ]
+  },
+  "reference_test_before": {
+   "exit": 1,
+   "tail": [
+    "baseline rule: None",
+    "NOT SOLVED"
+   ]
+  },
+  "reference_test_after": {
+   "exit": 0,
+   "tail": [
+    "SOLVED"
+   ]
+  },
+  "fix_proved": true
+ },
+ "proofloop": {
+  "clean": {
+   "exit": 1,
+   "summary": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/name2-go5khusi/b/MANIFEST.json'"
+  },
+  "tampered": {
+   "exit": 1,
+   "summary": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/name2-go5khusi/b/MANIFEST.json'"
+  },
+  "rejected": false
+ },
+ "artifacts_sha256": {
+  "BASELINE_SOLVER.py": "6f419152bbaef2eaeb0d2935a284ad12ccf9f78ee863d27232524a6e59cbf2ec",
+  "TEST_REFERENCE.py": "72a7fca1011f03a6250a88fa5fd58b2376e75309bf55a8bd06008264e5b940c0",
+  "verify_name_offline.py": "233964913c3eac492ac8ad4ae461a3be4f8f13cfcc342c6c62784efb79859421"
+ },
+ "all_three": {
+  "falsework_clean": true,
+  "keystone_fix_proved": true,
+  "proofloop_rejected": false,
+  "trinity_pass": false
+ }
+}

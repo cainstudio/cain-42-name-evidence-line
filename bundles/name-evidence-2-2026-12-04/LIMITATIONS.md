@@ -1,0 +1,4 @@
+- Record-level: the ARC solver is not re-executed by the public verifier; the solver source and the official task archive are not shipped (IP + dataset size). Counts are bound to the row export and the dataset SHA-256.
+- Constructed and public-benchmark evidence only; not a customer workload.
+- 0 external attestations; no third-party audit; self-generated evidence key (integrity, not identity).
+- ARC-AGI-2 0/120 is reported as 0. Training fit is not a solve.

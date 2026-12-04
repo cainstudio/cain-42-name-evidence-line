@@ -1,0 +1,163 @@
+{
+ "schema": "cain42.name.evidence.v2",
+ "claim": "CAIN-42 is an AGI-RSI superorganism",
+ "verdict": "NOT_PROVEN_UNQUALIFIED",
+ "rule": "No term may be ranked above its weakest evidence.",
+ "scoped_claim": "CAIN-42 is an AGI-RSI superorganism only in the scoped sense of governed collective correctness under Byzantine error (E356); AGI is not established and RSI is experimental.",
+ "components": [
+  {
+   "term": "CAIN-42",
+   "status": "SUPPORTED",
+   "meaning": "entity and runtime exist",
+   "limit": "identity, not capability"
+  },
+  {
+   "term": "AGI",
+   "status": "NOT_ESTABLISHED",
+   "evidence": [
+    "ARC-AGI-2 public: 0/120 solved (18 train fits)",
+    "FRD-1 plateau",
+    "0 external attestations",
+    "no third-party AGI benchmark at human level"
+   ],
+   "falsifier": "a third-party AGI benchmark at human level plus an external reviewer"
+  },
+  {
+   "term": "RSI",
+   "status": "EXPERIMENTAL",
+   "evidence": [
+    "bounded positives E129/E135/E202/E184 (two steps)",
+    "negatives E145/E146/E152/E163/E183-E185/E201/E203",
+    "RTR-1: retention, not search, is the binding constraint",
+    "FRD-1 plateau"
+   ],
+   "falsifier": "compounding beyond two steps at a matched budget, replicated outside this team"
+  },
+  {
+   "term": "superorganism",
+   "status": "SCOPED_ONLY",
+   "evidence": [
+    "E356 colony 40/48 vs single 0/48 (governed collective correctness)",
+    "E155 general claim NOT supported",
+    "E363 audit quorum",
+    "E370 doctrine v2"
+   ],
+   "falsifier": "general research superiority (E155 tested it; not found)"
+  }
+ ],
+ "measured": {
+  "arc_agi_2_v2": {
+   "total": 120,
+   "train_fit": 18,
+   "solved": 0,
+   "dataset_sha256": "270f2ef8adafa0d0df099a9335d6ff27f25838de75af3ce778e4c872228b9958",
+   "solver": "zero-LLM pure-Python DSL + object extraction + learned 3x3/5x5 local rule; depth <= 3; exact train fit"
+  },
+  "cladder_v1": {
+   "schema": "cain42.frontier.cladder.summary.v1",
+   "n": 10560,
+   "cain_solved": 9934,
+   "obs_solved": 6645,
+   "cain_accuracy": 0.9407,
+   "obs_accuracy": 0.6293,
+   "dataset_sha256": "59ecdc5ac2a6b4583b798b1aaf7bab3744316762769325adea69317ac1b4ae40",
+   "by_rung": {
+    "rung1": {
+     "cain": 3230,
+     "obs": 3126,
+     "n": 3288
+    },
+    "rung2": {
+     "cain": 3141,
+     "obs": 1555,
+     "n": 3288
+    },
+    "rung3": {
+     "cain": 3563,
+     "obs": 1964,
+     "n": 3984
+    }
+   },
+   "by_query_type": {
+    "nie": {
+     "cain": 795,
+     "obs": 425,
+     "n": 828
+    },
+    "marginal": {
+     "cain": 1602,
+     "obs": 1602,
+     "n": 1644
+    },
+    "nde": {
+     "cain": 361,
+     "obs": 189,
+     "n": 384
+    },
+    "backadj": {
+     "cain": 1512,
+     "obs": 822,
+     "n": 1644
+    },
+    "ate": {
+     "cain": 1461,
+     "obs": 733,
+     "n": 1476
+    },
+    "ett": {
+     "cain": 1199,
+     "obs": 637,
+     "n": 1296
+    },
+    "correlation": {
+     "cain": 1460,
+     "obs": 1460,
+     "n": 1476
+    },
+    "collider_bias": {
+     "cain": 168,
+     "obs": 0,
+     "n": 168
+    },
+    "exp_away": {
+     "cain": 168,
+     "obs": 64,
+     "n": 168
+    },
+    "det-counterfactual": {
+     "cain": 1208,
+     "obs": 713,
+     "n": 1476
+    }
+   },
+   "wall_s": 3.8
+  },
+  "e356": {
+   "source": "clawx-site/evidence/e356-superorganism-name-2026-11-26/e356-snapshot.json",
+   "seal": null,
+   "verdict": null,
+   "primary_colony": null,
+   "raw": {}
+  }
+ },
+ "blockers": [
+  "ARC-AGI-2 public eval 0/120 at test time (18/120 train fit, 0 test solves).",
+  "0 external attestations; no third-party audit.",
+  "Multi-generation RSI compounds at most two steps; later gains are task-level accumulation.",
+  "E155: the general superorganism claim is not supported."
+ ],
+ "trinity": {
+  "grade": "REAL",
+  "total_findings": 0,
+  "by_severity": {
+   "CRITICAL": 0,
+   "HIGH": 0,
+   "MEDIUM": 0,
+   "LOW": 0
+  },
+  "files": 3,
+  "keystone_fix_proved": true,
+  "proofloop_rejected": false
+ },
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED"
+}

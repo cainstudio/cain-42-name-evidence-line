@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.name.evidence.bundle.v2",
+ "files": {
+  "ARC2_RUN.json": "4e1a23dd7a51cfe23b15244f86c12f8b1a6a9ac5ee46d0ce731c1cc4d1b0ccd4",
+  "CLADDER_SUMMARY.json": "f3826640c0103c33198fd4ed2db846b5255778961c446016b8069c95d30264f8",
+  "LIMITATIONS.md": "611d8f1aa58392ded5c8e678d1b4b5062885043e62db6d3711407da8aa10e06d",
+  "NAME_EVIDENCE_V2.json": "aa1bbfa8bfeb9497b826fe3f5496233944bd24cfb2896636c622d76d5e378f0e",
+  "PUBLIC_KEY.txt": "c31affb1031076b2e6da3e540af769a34eb2c6ab1e052dbe22303bd7b9ed5e1d",
+  "README.md": "eebd075622e40eea0ef6913ceb1c4ed403c42f9b91fbf1f5a5fd7c27afc9058c",
+  "TRINITY_GATES.json": "4cd70a4dbf1f67a07ee4768586728126c4d07c2ac08e6908997b5e66e7a73607",
+  "verify_name_offline.py": "233964913c3eac492ac8ad4ae461a3be4f8f13cfcc342c6c62784efb79859421"
+ },
+ "merkle_root": "0efdf6170d0bdc694d6878a23c4d289ca9b1e0a76cf8e647bdab4f441b8f6c28",
+ "key_id": "NAME-EVIDENCE-2-KEY-2026-12-04",
+ "algorithm": "ed25519"
+}

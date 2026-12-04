@@ -1,0 +1,10 @@
+{
+ "schema": "cain42.signature.v1",
+ "algorithm": "ed25519",
+ "bundle_name": "name-docket-2026-12-04",
+ "merkle_root": "381b4ecc0a877e1c3d51e72eff49950c93521ba92df3fe421967242d3a27e9bc",
+ "manifest_sha256": "3e478a100295fb0c94c0b10e13898911d30abdd6a1c9fe957d2c68f69d2f661a",
+ "public_key": "d907ba95244c2717edd4e8b255b64114a9a064cdfaa3b04c4056287bb0f78d40",
+ "signature": "43e2e1e7c7f40b573ac937a614cd7243f003a3ee8b4a23f221cbc63ca3300cd298dcfb5857769184433d76c46ce393b2835bfceb2d5eefd2746563f69d6d3b05",
+ "signed_at": "2026-12-04T15:01:18Z"
+}

@@ -1,0 +1,31 @@
+{
+ "schema": "cain42.omega_publication_seals.subset.v1",
+ "meaning": "The OMEGA seal recorded for each bundle in this repository, copied from the public seal index. A seal certifies that CAIN-42 re-ran the bundle's own verifier and the IP guard at sealed_at; it is not proof the claim is true.",
+ "seals": {
+  "name-evidence-2-2026-12-04": {
+   "seal_label": "OMEGA-000001920",
+   "seal_number": 1920,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "0efdf6170d0bdc694d6878a23c4d289ca9b1e0a76cf8e647bdab4f441b8f6c28",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)",
+   "ip_flagged": 0,
+   "decision_id": "fd_6be5368e1f144185a92ddb46",
+   "sealed_at": "2026-12-04T15:10:01Z",
+   "bundle": "https://clawx.click/evidence/name-evidence-2-2026-12-04/",
+   "restored_from_signed_seal": true
+  },
+  "name-docket-2026-12-04": {
+   "seal_label": "OMEGA-000001922",
+   "seal_number": 1922,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "381b4ecc0a877e1c3d51e72eff49950c93521ba92df3fe421967242d3a27e9bc",
+   "verifier": "verify_docket_offline.py: exit 0 \u00b7 SUMMARY: 16/16 checks passed",
+   "ip_flagged": 0,
+   "decision_id": "fd_67c806175c25480883b30272",
+   "sealed_at": "2026-12-04T15:11:53Z",
+   "bundle": "https://clawx.click/evidence/name-docket-2026-12-04/"
+  }
+ }
+}

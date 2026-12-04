@@ -1,0 +1,8 @@
+{
+ "study": "ARCX-1 real ARC-AGI-1",
+ "effect": 0.0109,
+ "threshold": 0.03,
+ "verdict": "COLOR_ROLE_NOT_SUPPORTED",
+ "seal": "OMEGA-000001546",
+ "note": "400 real eval tasks; below the declared 0.03 material bar"
+}

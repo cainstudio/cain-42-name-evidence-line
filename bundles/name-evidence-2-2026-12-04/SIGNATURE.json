@@ -1,0 +1,7 @@
+{
+ "schema": "cain42.signature.v1",
+ "key_id": "NAME-EVIDENCE-2-KEY-2026-12-04",
+ "algorithm": "ed25519",
+ "public_key": "1fb58b4895bc2c12e950bcf4480996a405c0e5b6d961cd399ebeef4d6cc425be",
+ "signature": "57a5e866642420793fd867f14cec210a1db0702a811a635bb4eb397a617643326d49eb0cfe28795eb0b9cb188f07865bc2d306c6c88652c411a060e91fd97a01"
+}

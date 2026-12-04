@@ -1,0 +1,16 @@
+{
+ "schema": "cain42.name-docket.manifest.v1",
+ "bundle_name": "name-docket-2026-12-04",
+ "organization": "FIRME AI CORPORATION",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "generated_at": "2026-12-04T15:01:18Z",
+ "files": {
+  "ARCX_SQUARE.json": "a1a53c6782f7444d7a06f67767f63b9629247403771628e8d05efaa9335a141b",
+  "E155_ANALYSIS.json": "946f11826cb092b7158c710650aa92d8cb165a23155e229993d28cc5a7ec28f3",
+  "E356_ACCEPTANCE.json": "e731e924c423f6f5d09db19559ef49c6795840adf1d16f73f55b11272be50790",
+  "FRD_RUN_REPORT.json": "8f3fd967cb8b4a510054354d46d16f1b57ae619f71b02efd3df516efe5dbf243",
+  "NAME_DOCKET.json": "c8c35148f565ec91fea1444a69c7b911192e7e4e032d4619a4cea00c15bad7d3",
+  "NAME_DOCKET.md": "db9718f276b61b12645382b574a5cf3232f6ab68a39a2b30ff26548f3d17d00a",
+  "verify_docket_offline.py": "d35d8da1c6e25c08fa780d819ad0859b3399da41d8cde98bb9d57622df9a94b6"
+ }
+}
