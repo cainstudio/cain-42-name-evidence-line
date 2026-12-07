@@ -1,0 +1,42 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 2,
+  "PASS": 2,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 0,
+  "verifiers_run_ok": 2,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "name-docket-2026-12-04",
+   "seal": "OMEGA-000001922",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_docket_offline.py",
+   "tail": "SUMMARY: 16/16 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  },
+  {
+   "bundle": "name-evidence-2-2026-12-04",
+   "seal": "OMEGA-000001920",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_name_offline.py",
+   "tail": "SUMMARY: 16/16 checks passed",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.13
+  }
+ ]
+}
